@@ -1,4 +1,4 @@
-<img src="https://trello-attachments.s3.amazonaws.com/5e80ff1b5d0cda1150998a50/706x167/384dd4af1d8ba28f65da2017b4e945fe/logo.png"/>
+
 **Goal**
 > Accurately forecast COVID-19 cases, admissions, and deaths at the federal, state, and local levels as well as identify and project the impact of social distancing policies, weather, and other factors on the disease’s ability to spread using state of the art machine learning techniques in conjunction with specially curated data from our partner team task geography.
 
