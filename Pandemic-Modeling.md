@@ -4,11 +4,18 @@
 
 **Our Difference**
 
-There are a lot of different groups attempting to forecast COVID-19 and its spread. Our approach however, is fundamentally different in that rather than employ simple mathematical models we seek to utilize some of the most big and complex neural network architectures. While this approach might seem unintuitive these large neural network for time series forecasting architectures enable the model to learn on many different covariates and predict several outputs (admissions, deaths, new cases) at once rather than requiring separate models. Of course, this means that we also require a LOT of data. However, thanks to our partnership with [task-geo](https://github.com/CoronaWhy/task-geo), we have high-quality temporal data on COVID-19. Additionally, we plan on extensively leveraging transfer learning and other time series data augmentation methods. Altogether we aim to construct an effective template for using deep learning to forecast COVID-19 that can also be applied to future epidemics with limited data (or any other data constrained forecasting scenario).
+There are a lot of different groups attempting to forecast COVID-19 and its spread. Our approach, however, is fundamentally different in that rather than employ simple mathematical models we seek to utilize some of the most big and complex neural network architectures. While this approach might seem unintuitive, these large neural network for time series forecasting architectures enable the model to learn on many different covariates and predict several outputs (admissions, deaths, new cases) at once rather than requiring separate models. Of course, this means that we also require a LOT of data. However, thanks to our partnership with [task-geo](https://github.com/CoronaWhy/task-geo), we have high-quality temporal data on COVID-19. Additionally, we plan on extensively leveraging transfer learning and other time series data augmentation methods. Altogether we aim to construct an effective template for using deep learning to forecast COVID-19 that can also be applied to future epidemics with limited data (or any other data constrained forecasting scenario).
 
-**Team Lead**
+**Team**
 
-Isaac McKillen-Godfried [Email](mailto:isaac@paddlesoft.net)
+Isaac McKillen-Godfried Team Leader [Email](mailto:isaac@paddlesoft.net)
+Aradhana Data Scientist 
+Mike Honey Data Visualization Specialist 
+Iason Konstantinidis 
+Kevin Li Data Visualization
+Maggie Data Scientist
+Malavika Suresh Data Scientist 
+Wendy Mak 
 
 **Recruiting** 
 
