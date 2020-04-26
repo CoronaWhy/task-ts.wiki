@@ -32,4 +32,5 @@ Pranjalya Tiwari - Data
 We are actively looking for skilled epidemiologists, virologists, as well as additional data scientists willing to donate their time for this important endeavor. Please do not hesitate reach out to the team lead if at all interested.
 
 **Current Tasks**
+
 You can view our [Trello board](https://trello.com/b/vX7ROdJS/task-forecasting) for more information.
