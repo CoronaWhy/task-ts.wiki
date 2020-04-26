@@ -9,12 +9,19 @@ There are a lot of different groups attempting to forecast COVID-19 and its spre
 **Team**
 
 Isaac McKillen-Godfried Team Leader [Email](mailto:isaac@paddlesoft.net)
+
 Aradhana Data Scientist 
+
 Mike Honey Data Visualization Specialist 
+
 Iason Konstantinidis 
+
 Kevin Li Data Visualization
+
 Maggie Data Scientist
+
 Malavika Suresh Data Scientist 
+
 Wendy Mak 
 
 **Recruiting** 
