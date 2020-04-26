@@ -10,6 +10,9 @@ There are a lot of different groups attempting to forecast COVID-19 and its spre
 
 Isaac McKillen-Godfried [Email](mailto:isaac@paddlesoft.net)
 
+**Recruiting** 
+We are actively looking for skilled epidemiologists, virologists, as well as additional data scientists willing to donate their time for this important endeavor. Please do not hesitate reach out to the team lead if at all interested.
+
 
 
 
