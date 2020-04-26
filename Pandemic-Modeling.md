@@ -4,8 +4,9 @@
 
 **Our Difference**
 
-There are a lot of different groups attempting to forecast COVID-19 and its spread. Our approach however, is fundamentally different in that rather than employ simple mathematical models we seek to utilize some of the most big and complex neural network architectures. While this approach might seem unintuitive these large neural network for time series architectures enable the model to learn on many different cofactors and predict several outputs at once. Of course, this means that we also require a LOT of data. However, 
+There are a lot of different groups attempting to forecast COVID-19 and its spread. Our approach however, is fundamentally different in that rather than employ simple mathematical models we seek to utilize some of the most big and complex neural network architectures. While this approach might seem unintuitive these large neural network for time series forecasting architectures enable the model to learn on many different covariates and predict several outputs (admissions, deaths, new cases) at once rather than requiring separate models. Of course, this means that we also require a LOT of data. However, thanks to our 
 
 **Team**
+
 Isaac Godfried - Lead/Deep Learning Specialist
 
