@@ -20,9 +20,12 @@ Kevin Li - Data Visualization
 
 Maggie - Data Scientist
 
+Wendy Mak - Data Scientist
+
 Malavika Suresh - Data Scientist 
 
-Wendy Mak - Data Scientist
+Pranjalya Tiwari - Data 
+
 
 **Recruiting** 
 
