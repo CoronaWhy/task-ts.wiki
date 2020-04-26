@@ -8,7 +8,7 @@ There are a lot of different groups attempting to forecast COVID-19 and its spre
 
 **Team Lead**
 
-Isaac McKillen-Godfried [Email](isaac@paddlesoft.net)
+Isaac McKillen-Godfried [Email](mailto:isaac@paddlesoft.net)
 
 
 
