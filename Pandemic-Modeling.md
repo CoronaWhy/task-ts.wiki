@@ -10,7 +10,7 @@ There are a lot of different groups attempting to forecast COVID-19 and its spre
 
 Isaac McKillen-Godfried - Team Leader [Email](mailto:isaac@paddlesoft.net)
 
-Aradhana - Data Scientist 
+Aradhana Chaturvedi - Data Scientist 
 
 Mike Honey - Data Visualization Specialist 
 
