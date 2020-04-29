@@ -1,6 +1,10 @@
 Links to be posted here.
 
 ### Kick-off video 
-<iframe width="560" height="315" src="https://www.youtube.com/embed/LVblcKwcfes" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/LVblcKwcfes/0.jpg)](https://www.youtube.com/watch?v=LVblcKwcfes)
 
 ### Meeting Two
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/uKA-nZ92rh4/0.jpg)](https://www.youtube.com/watch?v=uKA-nZ92rh4)
+
+### Meeting Three 4/28
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ueEvqwuOl8A/0.jpg)](https://www.youtube.com/watch?v=ueEvqwuOl8A)
