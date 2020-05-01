@@ -18,7 +18,11 @@ Iason Konstantinidis - Software Dev/PM
 
 Kevin Li - Data Visualization
 
-Maggie - Data Scientist
+Maggie Wang - Data Scientist [Email](mailto:yeziwei.wang@gmail.com)
+
+* Experience with data wrangling, processing, modeling (time-series forecasting, supervised, unsupervised learning).
+* Proficient in Python, Pandas, Scikit-learn, Numpy, Matplotlib, SHAP.
+* Project experience with Keras, Pytorch. 
 
 Wendy Mak - Data Scientist
 
