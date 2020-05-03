@@ -24,6 +24,8 @@ Maggie Wang - Data Scientist [Email](mailto:yeziwei.wang@gmail.com)
 * Proficient in Python, Pandas, Scikit-learn, Numpy, Matplotlib, SHAP.
 * Project experience with Keras, Pytorch. 
 
+Serge Myroshnychenko - Epidemiologist 
+
 Wendy Mak - Data Scientist
 
 Malavika Suresh - Data Scientist 
