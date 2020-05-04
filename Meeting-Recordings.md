@@ -8,3 +8,7 @@ Links to be posted here.
 
 ### Meeting Three 4/28
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ueEvqwuOl8A/0.jpg)](https://www.youtube.com/watch?v=ueEvqwuOl8A)
+
+### Meeting Four 5/1
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9S5jCeFpSp0/0.jpg)](https://youtu.be/9S5jCeFpSp0)
