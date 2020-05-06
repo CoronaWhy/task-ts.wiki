@@ -1,3 +1,4 @@
+# Pandemic/Viral data-sources 
 | Dataset | Geo-Res | Time-Res | Additional Info |   |
 |---------|---------|----------|-----------------|---|
 | [Zika](https://github.com/cdcepi/zika)    | State   | Weekly   |   Only cases. Separate CSV files              |   |
@@ -6,4 +7,4 @@
 |      [SARS](https://www.kaggle.com/imdevskp/sars-outbreak-2003-complete-dataset)   |  Country       |    Daily      |        CSV data         |   |
 
 
-Non-virus data sources
+# Other Sources
