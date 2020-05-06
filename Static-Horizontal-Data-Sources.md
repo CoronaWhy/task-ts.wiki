@@ -6,3 +6,6 @@
 
 
 ## Distance 
+- Number of testing sites in county/state 
+- 
+-
