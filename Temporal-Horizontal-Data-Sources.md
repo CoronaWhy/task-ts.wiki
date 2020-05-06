@@ -1,3 +1,7 @@
+## Core Data 
+- New Cases 
+- Deaths
+- Hospitalizations
 ## Weather 
 - Humidity 
 - Temperature 
@@ -6,4 +10,4 @@
 - Wind speed 
 
 ## Social Distancing
-- Google Data
+- 
