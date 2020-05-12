@@ -16,3 +16,6 @@ Links to be posted here.
 ### Meeting Five 5/5
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/AgRfMWcAhCQ/0.jpg)](https://youtu.be/AgRfMWcAhCQ)
 
+### Meeting Six 5/8
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/aIiN2yNDStU/0.jpg)](https://youtu.be/aIiN2yNDStU)
