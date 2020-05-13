@@ -2,6 +2,7 @@
 Multiple data sources are incorporated together to predict new cases for COVID-19.
 - Time series data [link](https://coronadatascraper.com/)
 - Mobility data from Google COVID-19 Community Mobility Reports [link](https://www.google.com/covid19/mobility/index.html?hl=en)
+- Weather data from NASA [link](https://power.larc.nasa.gov/)
 
 # Data dictionary
 Field Name | Data Type | Description | Example | Notes
@@ -26,6 +27,13 @@ parks | integer | Mobility trends for places like local parks, national parks, p
 transit_stations | integer | Mobility trends for places like public transport hubs such as subway, bus, and train stations. | | min -100, max 180
 workplaces | integer | Mobility trends for places of work. | | min -93, max 164
 residential | integer | Mobility trends for places of residence. |  |min -11, max 55
+avg_temperature | float | average temperature (Celsius) measured at a certain lat/long | ||
+min_temperature | float | minimum temperature (Celsius) measured at a certain lat/long |||
+max_temperature | float | maximum temperature (Celsius) measured at a certain lat/long |||
+relative_humidity | float |relative humidity (%) measured at a certain lat/long |||
+specific_humidity | float |specific humidity (kg kg-1) measured at a certain lat/long |||
+pressure | float | Atmospheric pressure (kPa) measured at a certain lat/long |||
+
 
 
 
