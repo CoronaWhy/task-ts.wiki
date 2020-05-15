@@ -6,8 +6,9 @@ Thanks for your interest in time series forecasting at CoronaWhy. If you are int
 4. PM the team lead on Slack (or if you are not currently on the CoronaWhy Slack send the lead an email) with what tasks you think you could help with and your approximate weekly time commitment.
 
 ## Contributing Code
-1. All code requires at least one approving review. Code should include type hints and comply with Flake 8. 
+1. All code requires at least one approving review. 
 2. Non-notebook code must have unit tests and pass all unit/integration tests.
+3. Code should include type hints and comply with Flake 8. 
 
 ## Filing issues
 1. Before opening an issue please use the search feature to check there is not an existing issue.
