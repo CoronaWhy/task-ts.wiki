@@ -21,6 +21,9 @@ active | integer | number of active cases
 tested | integer | The cumulative number of tests from which results have been obtained (does not include pending tests) |  | min 0, max 6553449
 hospitalized | integer  | The cumulative number of patients hospitalized for COVID-19| 
 discharged | integer | The cumulative number of patients discharged after hospitalization for COVID-19 | 
+year | integer | year of the record |
+month | integer | month of the record |
+weekday | integer | day of the week of the record |
 retail_recreation | integer | Mobility trends for places like restaurants, cafes, shopping centers, theme parks, museums, libraries, and movie theaters. |  | min -100, max 187
 grocery_pharmacy | integer | Mobility trends for places like grocery markets, food warehouses, farmers markets, specialty food shops, drug stores, and pharmacies. | | min -100, max 136
 parks | integer | Mobility trends for places like local parks, national parks, public beaches, marinas, dog parks, plazas, and public gardens. | | min-100, max 324
