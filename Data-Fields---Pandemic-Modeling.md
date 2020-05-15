@@ -24,12 +24,12 @@ discharged | integer | The cumulative number of patients discharged after hospit
 year | integer | year of the record |
 month | integer | month of the record |
 weekday | integer | day of the week of the record |
-retail_recreation | integer | Mobility trends for places like restaurants, cafes, shopping centers, theme parks, museums, libraries, and movie theaters. |  | min -100, max 187
-grocery_pharmacy | integer | Mobility trends for places like grocery markets, food warehouses, farmers markets, specialty food shops, drug stores, and pharmacies. | | min -100, max 136
-parks | integer | Mobility trends for places like local parks, national parks, public beaches, marinas, dog parks, plazas, and public gardens. | | min-100, max 324
-transit_stations | integer | Mobility trends for places like public transport hubs such as subway, bus, and train stations. | | min -100, max 180
-workplaces | integer | Mobility trends for places of work. | | min -93, max 164
-residential | integer | Mobility trends for places of residence. |  |min -11, max 55
+mobility_retail_recreation | integer | Mobility trends for places like restaurants, cafes, shopping centers, theme parks, museums, libraries, and movie theaters. |  | min -100, max 187
+mobility_grocery_pharmacy | integer | Mobility trends for places like grocery markets, food warehouses, farmers markets, specialty food shops, drug stores, and pharmacies. | | min -100, max 136
+mobility_parks | integer | Mobility trends for places like local parks, national parks, public beaches, marinas, dog parks, plazas, and public gardens. | | min-100, max 324
+mobility_transit_stations | integer | Mobility trends for places like public transport hubs such as subway, bus, and train stations. | | min -100, max 180
+mobility_workplaces | integer | Mobility trends for places of work. | | min -93, max 164
+mobility_residential | integer | Mobility trends for places of residence. |  |min -11, max 55
 avg_temperature | float | average temperature (Celsius) measured at a certain lat/long | ||
 min_temperature | float | minimum temperature (Celsius) measured at a certain lat/long |||
 max_temperature | float | maximum temperature (Celsius) measured at a certain lat/long |||
