@@ -22,3 +22,6 @@ Links to be posted here.
 
 ### Meeting Seven 5/11
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/d1bcwnxrjbg/0.jpg)](https://youtu.be/d1bcwnxrjbg)
+
+### Meeting Eight 5/14
+
