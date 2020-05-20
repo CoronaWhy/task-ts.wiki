@@ -24,4 +24,4 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/d1bcwnxrjbg/0.jpg)](https://youtu.be/d1bcwnxrjbg)
 
 ### Meeting Eight 5/14
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Eue57lkEcBk/1.jpg)](https://youtu.be/Eue57lkEcBk)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Eue57lkEcBk/0.jpg)](https://youtu.be/Eue57lkEcBk)
