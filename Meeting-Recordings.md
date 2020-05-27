@@ -25,3 +25,6 @@ Links to be posted here.
 
 ### Meeting Eight 5/14
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/Eue57lkEcBk/0.jpg)](https://youtu.be/Eue57lkEcBk)
+
+### Talk about project and intro 
+
