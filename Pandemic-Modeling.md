@@ -26,12 +26,11 @@ Maggie Wang - Data Scientist [Email](mailto:yeziwei.wang@gmail.com)
 
 Serge Myroshnychenko - Epidemiologist 
 
-Wendy Mak - Data Scientist
-
 Malavika Suresh - Data Scientist 
 
-Pranjalya Tiwari - Data 
+Pranjalya Tiwari - Data Scientist
 
+Wendy Mak - Data Scientist
 
 **Recruiting** 
 
