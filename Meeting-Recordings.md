@@ -30,7 +30,7 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/ZiCsrOJn_y4/0.jpg)](https://youtu.be/ZiCsrOJn_y4)
 
 ### Meeting Ten 5/26 
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/aIiN2yNDStU/1.jpg)](https://youtu.be/p-ilqZygCIw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/aIiN2yNDStU/0.jpg)](https://youtu.be/p-ilqZygCIw)
 
 ### Data Infrastructure Meeting 5/28
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/G3RNyUi0xAo/0.jpg)](https://youtu.be/G3RNyUi0xAo)
