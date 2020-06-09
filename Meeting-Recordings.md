@@ -39,7 +39,7 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/UjCtisQJo24/0.jpg)](https://youtu.be/UjCtisQJo24)
 
 ### Meeting 11
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/c4fsk3oolEw/1.jpg)](https://youtu.be/PsyQRWxB2Jw)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/c4fsk3oolEw/2.jpg)](https://youtu.be/PsyQRWxB2Jw)
 
 ### Meeting 12 6/5
 
