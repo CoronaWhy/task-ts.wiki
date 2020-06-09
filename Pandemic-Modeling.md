@@ -32,6 +32,9 @@ Pranjalya Tiwari - Data Scientist
 
 Wendy Mak - Data Scientist
 
+Michael Wang - Data Scientist [Email](mailto:hecheng.wang@gmail.com)
+
+
 **Recruiting** 
 
 We are actively looking for skilled epidemiologists, virologists, as well as additional data scientists willing to donate their time for this important endeavor. Please do not hesitate reach out to the team lead if at all interested.
