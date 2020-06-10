@@ -10,4 +10,5 @@
 ### Other Sources
 | Dataset | Geo Res | Time Res | Additional Info |   |
 |---------|---------|----------|-----------------|---|
-| 
+| Solar Data| Country| Hourly | CSV |
+| Wind Data| Country | Hourly | CSV|
