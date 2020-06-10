@@ -3,10 +3,14 @@ With new COVID-19 data coming in on a daily basis we need to have pipelines to j
 ![Airflow Image](https://storage.googleapis.com/coronaviruspublicdata/Data%20Pipeline-3.png)
 
 **Airflow**
+
 Airflow will be used to schedule daily jobs to persist data to GCS and Dataverse. 
 
 
 **GCS Layout**
-GCS will be organized into buckets based on directory.
 
-** **
+GCS will be organized into directories based on the date. For example COVID files will be stashed 
+`06-10-2020/raw_data.csv`
+
+** Big Query **
+
