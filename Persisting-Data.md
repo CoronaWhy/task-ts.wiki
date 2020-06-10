@@ -10,7 +10,8 @@ Airflow will be used to schedule daily jobs to persist data to GCS and Dataverse
 **GCS Layout**
 
 GCS will be organized into directories based on the date. For example COVID files will be stashed 
-`06-10-2020/raw_data.csv`
+`06-10-2020/raw_data.csv` This enables restoring data in case our data sources change.
 
-** Big Query **
+**Big Query**
+Enabling easy access to the COVID-19 data for both training models and analysis by epidemiologist is crucial. For this purpose BQ will be utilized. We plan on 
 
