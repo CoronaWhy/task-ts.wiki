@@ -42,6 +42,9 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/c4fsk3oolEw/0.jpg)](https://youtu.be/PsyQRWxB2Jw)
 
 ### Meeting 12 6/5
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vzYU2-iUZwI/0.jpg)](https://www.youtube.com/watch?v=vzYU2-iUZwI)
+
+### Meeting 13 6/9
 
 
 
