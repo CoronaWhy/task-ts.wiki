@@ -13,5 +13,6 @@ GCS will be organized into directories based on the date. For example COVID file
 `06-10-2020/raw_data.csv` This enables restoring data in case our data sources change.
 
 **Big Query**
-Enabling easy access to the COVID-19 data for both training models and analysis by epidemiologist is crucial. For this purpose BQ will be utilized. We plan on 
+
+Enabling easy access to the COVID-19 data for both training models and analysis by epidemiologists is crucial. For this purpose Google Big Query will be utilized. We plan on stashing all of our data in easy to query tables.
 
