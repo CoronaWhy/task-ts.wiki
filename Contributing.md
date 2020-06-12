@@ -14,3 +14,7 @@ Thanks for your interest in time series forecasting at CoronaWhy. If you are int
 1. Before opening an issue please use the search feature to check there is not an existing issue.
 2. Properly label the issue as bug, enhancement, or feature request. 
 3. Include clear details to reproduce the issue (OS, Cloud v.s. local)
+
+## Accessing Data
+1. Data available to the public is hosted on Dataverse.
+2. Data that requires signing a MUOC is hosted on GCP. 
