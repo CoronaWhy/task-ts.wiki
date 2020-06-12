@@ -10,6 +10,7 @@ Thanks for your interest in time series forecasting at CoronaWhy. If you are int
 1. All code requires at least one approving review. 
 2. Non-notebook code must have unit tests and pass all unit/integration tests.
 3. Code should include type hints and comply with Flake 8. 
+4. Model contributions should all go into the core repo. 
 
 ## Filing issues
 1. Before opening an issue please use the search feature to check there is not an existing issue.
