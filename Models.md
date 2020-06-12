@@ -20,4 +20,4 @@ complexity, we propose a novel approach called Cross-Dimensional Self-Attention
 (CDSA) to process each dimension sequentially, yet in an order-independent manner. Our extensive experiments on four real-world datasets, including three standard
 benchmarks and our newly collected NYC-traffic dataset, demonstrate that our
 approach outperforms the state-of-the-art imputation and forecasting methods. A
-detailed systematic analysis confirms the effectiveness of our design choices
+detailed systematic analysis confirms the effectiveness of our design choices.
