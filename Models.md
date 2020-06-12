@@ -2,6 +2,7 @@
 
 ## [CDSA: Cross-Dimensional Self-Attention for Multivariate, Geo-tagged Time Series Imputation](https://arxiv.org/pdf/1905.09904.pdf)
 _Jiawei Ma, Zheng Shou, Alireza Zareian, Hassan Mansour, Anthony Vetro, Shih-Fu Chang_
+
 Many real-world applications involve multivariate, geo-tagged time series data: at
 each location, multiple sensors record corresponding measurements. For example,
 air quality monitoring system records PM2.5, CO, etc. The resulting time-series
