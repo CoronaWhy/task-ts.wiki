@@ -4,6 +4,7 @@ Thanks for your interest in time series forecasting at CoronaWhy. If you are int
 2. Review our Trello board for tasks you might be able to help.
 3. Skim through our most recent meetings.
 4. PM the team lead on Slack (or if you are not currently on the CoronaWhy Slack send the lead an email) with what tasks you think you could help with and your approximate weekly time commitment.
+5. Please try to attend meetings and/or communicate your progress on issues via Slack, Trello, or GitHub.
 
 ## Contributing Code
 1. All code requires at least one approving review. 
