@@ -48,7 +48,7 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/jWSCl9XLbm4/0.jpg)](https://www.youtube.com/watch?v=jWSCl9XLbm4)
 
 ### Meeting 14 6/12
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vzYU2-iUZwI/1.jpg)](https://drive.google.com/open?id=1Cbwf-mOgL0ObAqR-VoLckmDEb7PUkUYt)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/jWSCl9XLbm4/0.jpg)](https://drive.google.com/open?id=1Cbwf-mOgL0ObAqR-VoLckmDEb7PUkUYt)
 
 
 
