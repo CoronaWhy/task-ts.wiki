@@ -46,5 +46,8 @@ Links to be posted here.
 
 ### Meeting 13 6/9
 
+### Meeting 14 6/12
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/vzYU2-iUZwI/1.jpg)](https://drive.google.com/open?id=1Cbwf-mOgL0ObAqR-VoLckmDEb7PUkUYt)
+
 
 
