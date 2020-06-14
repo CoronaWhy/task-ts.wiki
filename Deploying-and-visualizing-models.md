@@ -3,7 +3,7 @@
 - Analyze models performance both over historical test set and new test data.
 
 **Deploying models**
-- Dockerize model (this should be handled automatically in flow). Dockerfile should contain necessary packages.
+- Dockerize model (this should be handled automatically in flow). `TimeModel` class should include an infer function. Dockerfile should contain necessary packages.
 - Model weights are automatically uploaded to GCS into a bucket called `ts-model-prod`  
 - Dockerfile should take as input path to the weight file. So that all that requires changing to updated model.
 - Models predictions are continuously saved to a GCS bucket `ts-predictions-prod/{model-id}`
