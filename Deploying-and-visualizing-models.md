@@ -12,4 +12,4 @@
 - New data gathers over a 50 day period.
 - This data is split into two partitions. 18 of these days will be added to the test set and the remaining 32 days will be incorporated as new training data.
 - Model preforms better on the previous historical dataset
-- Both old model and new model run on the newly acquired test set.
+- Both old model has test metric computed and new model is run on the newly acquired test set.
