@@ -8,6 +8,7 @@
 - Dockerfile should take as input path to the weight file. So that all that requires changing to updated model.
 
 **(Re)-Deployment Architecture**
--  Historical data gathers over the next few weeks and then Air
+- New data gathers over a 50 day period.
+- This data is split into two partitions. 18 of these days will be added to the test set and the remaining 32 days will be incorporated as new training data.
 - Model preforms better on the previous historical dataset
-- Model preforms newly acquired test set (i.e. . 
+- Both old model and new model run on the newly acquired test set.
