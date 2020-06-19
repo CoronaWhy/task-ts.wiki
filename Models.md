@@ -20,3 +20,6 @@ complexity, we propose a novel approach called Cross-Dimensional Self-Attention
 benchmarks and our newly collected NYC-traffic dataset, demonstrate that our
 approach outperforms the state-of-the-art imputation and forecasting methods. A
 detailed systematic analysis confirms the effectiveness of our design choices.
+
+![image](https://drive.google.com/uc?export=view&id=1qJzGTBewD-Q9gT7M1FaKqAKW7H6S4OBK)
+
