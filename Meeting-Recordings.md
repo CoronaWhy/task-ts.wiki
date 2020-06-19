@@ -52,6 +52,7 @@ Links to be posted here.
 [![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/jWSCl9XLbm4/0.jpg)](https://drive.google.com/open?id=1Cbwf-mOgL0ObAqR-VoLckmDEb7PUkUYt)
 
 ### Meeting 15 6/16
-https://drive.google.com/file/d/1I1nsfNr-9ZLjDFSEVhhrRwrNmXJzo966/view?usp=sharing
+[Recording](https://drive.google.com/file/d/1I1nsfNr-9ZLjDFSEVhhrRwrNmXJzo966/view?usp=sharing)  [Minutes]()
 
-##
+## Meeting 6/18
+[Recording](https://drive.google.com/file/d/1HaP_YLSCyxXV-S7ozNc_usHeZVEQaHai/view?usp=sharing) ()
