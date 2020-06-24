@@ -55,6 +55,6 @@ Links to be posted here.
 [Recording](https://drive.google.com/file/d/1I1nsfNr-9ZLjDFSEVhhrRwrNmXJzo966/view?usp=sharing)  [Minutes]()
 
 ### Meeting 6/18
-[Recording](https://drive.google.com/file/d/1HaP_YLSCyxXV-S7ozNc_usHeZVEQaHai/view?usp=sharing) (https://drive.google.com/file/d/1I1nsfNr-9ZLjDFSEVhhrRwrNmXJzo966/view?usp=sharing)
+[Recording](https://drive.google.com/file/d/1I1nsfNr-9ZLjDFSEVhhrRwrNmXJzo966/view?usp=sharing)
 
 ### Meeting 6/23
