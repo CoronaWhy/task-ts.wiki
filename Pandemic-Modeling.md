@@ -41,6 +41,6 @@ We are actively looking for skilled epidemiologists, virologists, as well as add
 
 **Current Tasks**
 
-You can view our [Trello board](https://trello.com/b/vX7ROdJS/task-forecasting) for more information.
+You can view our [Task-TS GitHub Board](https://trello.com/b/vX7ROdJS/task-forecasting) for more information on tasks related to COVID-19.
 
 [Road Map](https://docs.google.com/document/d/14sWyxV2ZaLHAV8L-e8mOIBgF1_JJwdxW_sCwzQ2gbig/edit)
