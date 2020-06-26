@@ -3,7 +3,7 @@
 
 Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
 
-(1) **Coronavirus and response** 
+(1) **[Coronavirus and response](https://towardsdatascience.com/sweeping-towards-better-coronavirus-forecasting-cce3b5d9a6f9)** 
 - Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to look-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
 - Use trained models to provide insights into virus transmission mechanics and utility of public policy interventions.
 - Develop a central publicly available temporal data lake for Coronavirus that other epidemiologists and researchers can leverage.
@@ -11,7 +11,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - If possible develop models to forecast patient length of stay in hospitals and risk of decompensation to aid in discharge planning and early warning systems for physicians.
 
 (2) **Epidemiology**
-While classical statistical models 
+
 - Demonstrate the utility of temporal machine learning as a broader tool for studying pandemics, spread of disease, and public health crisis.
 - Show how temporal machine learning models can help gauge the impact of public policy interventions.  
 
@@ -23,8 +23,9 @@ While classical statistical models
 
 (4) **ML Ops**
 
-- Showcase experiment tracking best practices.
+- Showcase experiment tracking best practices with configuration files.
 - Proper unit tests and continuous deployment of packages and models
+- 
 
 (5) **Data Science Teams**
 
@@ -38,7 +39,7 @@ While classical statistical models
 
 4. Task agnostic forecasting framework that can be leveraged to forecast time series problem.
 
-5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, and other related datasets persisted to Dataverse.
+5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, Ebola and other related datasets persisted to Dataverse.
 
 ### Current Active Projects 
 
