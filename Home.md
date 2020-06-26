@@ -1,7 +1,7 @@
 ### Task Time Series (TS)
 ![Cross Roads](https://wwwassets.rand.org/content/rand/blog/rand-review/2017/07/america-and-the-world-are-at-a-crossroads/jcr:content/par/blogpost.aspectcrop.868x455.cm.jpg/1498828970974.jpg)
 
-Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value the broader CoronaWhy organization and global AI4Good community in the following ways:
+Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
 
 (1) **Coronavirus and response** 
 - Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to look-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
