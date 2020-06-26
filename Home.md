@@ -18,6 +18,9 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 (4) **MLOps**
 
+(5) **Data Science Teams**
+
+
 ### Current Active Projects 
 
 1. Pandemic Modeling 
