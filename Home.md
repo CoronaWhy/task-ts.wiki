@@ -6,4 +6,22 @@ Welcome to the CoronaWhy Task Time Series. We currently are focused on two major
 
 If you have another time series task related to COVID-19 please let us know.
 
-### Task-TS Value 
+### Task-Time Series
+Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value the broader CoronaWhy organization and global community in the following ways:
+
+(1) **Coronavirus** 
+- Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to look-down or open up specific counties.
+- Use trained models to provide insights into virus transmission mechanics and utility of public policy interventions.
+- Develop a central publicly available temporal data lake for Coronavirus that other epidemiologists and researchers can leverage.
+- If possible develop models to forecast patient length of stay in hospitals and risk of decompensation to aid in discharge planning and early warning systems for physicians.
+
+(2) **Epidemiology**
+- Demonstrate the utility of temporal machine learning as broader tool for studying pandemics, spread of disease, and public health crisis.
+- Show how temporal machine learning models can help gauge the impact of public policy interventions.  
+
+(3) **Machine Learning Research** 
+- Develop few shot learning techniques for time series forecasting that can effectively train models to forecast on limited data.
+- Devise multi-modal learning techniques that can effectively incorporate static meta-data with temporal data.
+- F
+
+(4) **MLOps**
