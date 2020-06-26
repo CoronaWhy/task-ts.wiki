@@ -1,11 +1,3 @@
-Welcome to the CoronaWhy Task Time Series. We currently are focused on two major tasks:
-
-1. Pandemic Modeling 
-
-2. Patient Forecasting (blocked due to lack of data)
-
-If you have another time series task related to COVID-19 please let us know.
-
 ### Task-Time Series
 Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value the broader CoronaWhy organization and global community in the following ways:
 
@@ -25,3 +17,11 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - F
 
 (4) **MLOps**
+
+### Current Active Projects 
+
+1. Pandemic Modeling 
+
+2. Patient Forecasting (blocked due to lack of data)
+
+If you have another time series task related to COVID-19 please let us know.
