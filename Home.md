@@ -1,5 +1,5 @@
 ### Task-Time Series
-Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value the broader CoronaWhy organization and global community in the following ways:
+Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value the broader CoronaWhy organization and global AI4Good community in the following ways:
 
 (1) **Coronavirus** 
 - Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to look-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
@@ -14,7 +14,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 (3) **Machine Learning Research** 
 - Develop few shot learning techniques for time series forecasting that can effectively train models to forecast on limited data.
 - Devise multi-modal learning techniques that can effectively incorporate geo-spatial data and meta-data with temporal data.
-- Showcase 
+- Cracking one the "black-box" and providing new ways to explain deep models.
 - Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
 (4) **MLOps**
@@ -23,9 +23,10 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 ### Goals/Concrete Deliverables 
 (1) Publications in top Machine Learning Conferences 
-(2) 
-
-(3) Daily dashboard of expected Coronavirus spread in all U.S. and Western European Counties 
+(2) Publications in top epidemiology journals
+(3) Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
+(4) Task agnostic forecasting framework to work on any time series problem.
+(5) Geo-spatial/temporal data lake of COVID-19, SARS, MERs, and other related datasets persisted to Dataverse.
 
 ### Current Active Projects 
 
