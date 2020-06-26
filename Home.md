@@ -15,12 +15,17 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - Develop few shot learning techniques for time series forecasting that can effectively train models to forecast on limited data.
 - Devise multi-modal learning techniques that can effectively incorporate geo-spatial data and meta-data with temporal data.
 - Showcase 
-- Figure out innovative ways to integrate 
+- Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
 (4) **MLOps**
 
 (5) **Data Science Teams**
 
+### Goals/Concrete Deliverables 
+(1) Publications in top Machine Learning Conferences 
+(2) 
+
+(3) Daily dashboard of expected Coronavirus spread in all U.S. and Western European Counties 
 
 ### Current Active Projects 
 
