@@ -1,3 +1,4 @@
+![Model Development Process](https://files.slack.com/files-pri/T010AFRC1L5-F015AJ6MHSS/dev-model_deployment.png)
 **Goals**
 - Easily re-train and re-deploy models
 - Analyze models performance both over historical test set and new test data.
