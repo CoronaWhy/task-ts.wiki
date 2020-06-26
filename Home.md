@@ -24,8 +24,8 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 (4) **ML Ops**
 
 - Showcase experiment tracking best practices with configuration files.
-- Proper unit tests and continuous deployment of packages and models
-- 
+- Proper unit tests and continuous deployment of packages and models to production.
+- Versioned datasets that enable completely reproducible results. 
 
 (5) **Data Science Teams**
 
@@ -41,7 +41,10 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, Ebola and other related datasets persisted to Dataverse.
 
+6. 
+
 ### Current Active Projects 
+For more on our active projects please see our 
 
 1. Pandemic Modeling 
 
