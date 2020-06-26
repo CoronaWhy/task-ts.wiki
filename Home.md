@@ -11,6 +11,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - If possible develop models to forecast patient length of stay in hospitals and risk of decompensation to aid in discharge planning and early warning systems for physicians.
 
 (2) **Epidemiology**
+While classical statistical models 
 - Demonstrate the utility of temporal machine learning as a broader tool for studying pandemics, spread of disease, and public health crisis.
 - Show how temporal machine learning models can help gauge the impact of public policy interventions.  
 
@@ -21,7 +22,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
 (4) **ML Ops**
-- 
+
 - Showcase experiment tracking best practices.
 - Proper unit tests and continuous deployment of packages and models
 
@@ -29,11 +30,15 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 ### Goals/Concrete Deliverables 
 
-(1) Publications in top Machine Learning Conferences 
-(2) Publications in top epidemiology journals
-(3) Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
-(4) Task agnostic forecasting framework to work on any time series problem.
-(5) Geo-spatial/temporal data lake of COVID-19, SARS, MERs, and other related datasets persisted to Dataverse.
+1. Publications in top Machine Learning Conferences on novel time series forecasting models and few-shot learning methods
+
+2. Publications in top epidemiology journals on machine learning as methodological tool in studying COVID-19 and recommended interventions based on our model.
+
+3. Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
+
+4. Task agnostic forecasting framework that can be leveraged to forecast time series problem.
+
+5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, and other related datasets persisted to Dataverse.
 
 ### Current Active Projects 
 
