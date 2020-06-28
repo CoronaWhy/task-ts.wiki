@@ -23,9 +23,10 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 (4) **ML Ops**
 
-- Showcase experiment tracking best practices with configuration files.
-- Show template for proper unit tests and continuous deployment of packages and models to production.
+- Showcase experiment tracking and extendibility best practices with configuration files.
+- Show template for proper unit tests and continuous deployment of packages and ML models to production.
 - Demonstrate how versioned datasets enable completely reproducible results. 
+- Develop continuous retraining pipelines that automatically train and re-deploy top models as new data comes in.
 
 (5) **Data Science Teams**
 
