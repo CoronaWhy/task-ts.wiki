@@ -12,6 +12,8 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 (2) **Epidemiology**
 
+While epidemiology has long used simple statistical models few studies have explored using modern deep learning techniques such as LSTMs, NARX, etc. Specifically we aim to do the following:
+
 - Demonstrate the utility of temporal machine learning as a broader tool for studying pandemics, spread of disease, and public health crises.
 - Show how temporal machine learning models can help gauge the impact of public policy interventions.  
 
@@ -22,6 +24,8 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 - Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
 (4) **ML Ops**
+
+MLOps is a relatively new field that seeks to integrate techniques from software engineering and DevOps to make ML models function well in a production setting. As a new field we have the opportunity to help set standards and best practices with the way we develop our models and deploy them in a production environment.
 
 - Showcase experiment tracking and extendibility best practices with configuration files.
 - Show template for proper unit tests and continuous deployment of packages and ML models to production.
