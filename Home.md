@@ -4,6 +4,9 @@
 Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
 
 (1) **[Coronavirus and response](https://towardsdatascience.com/sweeping-towards-better-coronavirus-forecasting-cce3b5d9a6f9)** 
+
+Directly reducing the loss of life and economic impact of Coronavirus through effective forecasting and gauging policy interventions remains our primary objective.
+
 - Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to lock-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
 - Use trained models to provide insights into virus transmission mechanics and utility of public policy interventions.
 - Develop a central publicly available temporal data lake for Coronavirus that other epidemiologists and researchers can leverage.
