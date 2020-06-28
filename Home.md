@@ -38,7 +38,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 3. Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
 
-4. Task agnostic open-source forecasting framework that can be leveraged to forecast time series problem. Along with pre-trained weights that can easily 
+4. Task agnostic open-source forecasting framework that can be leveraged to forecast time series problem. Along with pre-trained weights that can easily be loaded as a starting point for training models.
 
 5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, Ebola and other related datasets persisted to Dataverse.
 
