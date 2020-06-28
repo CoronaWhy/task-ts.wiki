@@ -61,5 +61,5 @@ For more details on our active projects and issues see our [GitHub board]() and 
 
 1. Analyze the effects of pre-training on COVID-19 forecasting performance. 
 2. Analyze the effects of Google mobility data on COVID-19 forecasting performance. 
-3. Create general pre-trained weights on flow data. 
-4. Add ad 
+3. Create general pre-trained weights on flow data for n = 3 encoders. 
+4. EAD
