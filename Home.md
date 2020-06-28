@@ -1,7 +1,7 @@
 ### Task Time Series (TS)
 ![Cross Roads](https://wwwassets.rand.org/content/rand/blog/rand-review/2017/07/america-and-the-world-are-at-a-crossroads/jcr:content/par/blogpost.aspectcrop.868x455.cm.jpg/1498828970974.jpg)
 
-Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
+Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and data engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
 
 (1) **[Coronavirus and response](https://towardsdatascience.com/sweeping-towards-better-coronavirus-forecasting-cce3b5d9a6f9)** 
 
@@ -41,7 +41,7 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 (5) **Data Science Teams**
 - Create a template for how a globally distributed volunteer data science team of various experience levels can effect positive social change.
 - Highlight pair-programming techniques and documentation strategies that allow new-teammates to quickly get up to speed. 
-- Show how data scientist, data engineers, epidemiologists, and public health officials can effectively work together to achieve positive results
+- Show how data scientist, data engineers, epidemiologists, and public health officials can effectively work together despite different backgrounds and vocabularies. 
 
 ### Goals/Concrete Deliverables 
 
