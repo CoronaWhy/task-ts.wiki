@@ -39,6 +39,9 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 - Develop continuous retraining pipelines that automatically train and re-deploy top models as new data comes in.
 
 (5) **Data Science Teams**
+- Create a template for how a globally distributed volunteer data science team of various experience levels can effect positive social change.
+- Highlight pair-programming techniques and documentation strategies that allow new-teammates to quickly get up to speed. 
+- 
 
 ### Goals/Concrete Deliverables 
 
