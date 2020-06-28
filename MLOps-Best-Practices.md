@@ -2,3 +2,14 @@ At Task-TS we aim to set broadly applicable standards to versioning, tracking, d
 
 
 **Reproducible Results** 
+In order for experiments to be reproducible three major things need to be met:
+
+1. Data Versioning 
+
+   a. Store all data on a daily basis to GCS and Dataverse.
+   b.
+
+2. Experiment tracking 
+3. Code versioning 
+
+** Extendibility Best Practices** 
