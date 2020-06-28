@@ -17,8 +17,8 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 (3) **Machine Learning Research** 
 - Develop few shot learning techniques for time series forecasting that can effectively train models to forecast on limited data.
-- Devise multi-modal learning techniques that can effectively incorporate geo-spatial data and meta-data with temporal data.
-- Cracking one the "black-box" and providing new ways to explain deep models.
+- Devise multi-modal learning techniques that can effectively incorporate geo-spatial data and other forms of meta-data with temporal data.
+- Crack open the "black-box" on deep models and provide new ways to explain and visualize deep models predictions.
 - Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
 (4) **ML Ops**
