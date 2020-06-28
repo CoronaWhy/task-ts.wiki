@@ -4,7 +4,7 @@
 Task TS sits at the crossroads of a lot of interesting areas within epidemiology, machine learning, time-series forecasting, data analysis,  and software engineering. We aim to provide value to the broader CoronaWhy organization and global AI4Good community in the following ways:
 
 (1) **[Coronavirus and response](https://towardsdatascience.com/sweeping-towards-better-coronavirus-forecasting-cce3b5d9a6f9)** 
-- Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to look-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
+- Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to lock-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
 - Use trained models to provide insights into virus transmission mechanics and utility of public policy interventions.
 - Develop a central publicly available temporal data lake for Coronavirus that other epidemiologists and researchers can leverage.
 - Develop models to help forecast the economic impact in terms of jobs and GDP of proposed interventions.
@@ -32,13 +32,13 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 ### Goals/Concrete Deliverables 
 
-1. Publications in top Machine Learning Conferences on novel time series forecasting models and few-shot learning methods
+1. Publications in top Machine Learning Conferences on novel time series forecasting models and few-shot times series learning methods
 
 2. Publications in top epidemiology journals on machine learning as methodological tool in studying COVID-19 and recommended interventions based on our model.
 
 3. Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
 
-4. Task agnostic forecasting framework that can be leveraged to forecast time series problem.
+4. Task agnostic open-source forecasting framework that can be leveraged to forecast time series problem. Along with pre-trained weights that can easily 
 
 5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, Ebola and other related datasets persisted to Dataverse.
 
