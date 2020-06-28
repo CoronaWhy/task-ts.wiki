@@ -41,7 +41,7 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 (5) **Data Science Teams**
 - Create a template for how a globally distributed volunteer data science team of various experience levels can effect positive social change.
 - Highlight pair-programming techniques and documentation strategies that allow new-teammates to quickly get up to speed. 
-- 
+- Show how data scientist, data engineers, epidemiologists, and public health officials can effectively work together to achieve positive results
 
 ### Goals/Concrete Deliverables 
 
