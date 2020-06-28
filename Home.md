@@ -18,6 +18,9 @@ While epidemiology has long used simple statistical models few studies have expl
 - Show how temporal machine learning models can help gauge the impact of public policy interventions.  
 
 (3) **Machine Learning Research** 
+
+Few deep learning research has studied few-shot learning for time series forecasting. We aim to develop broadly applicable models that learn to transfer knowledge in a hierarchical fashion so that in case of a pandemic, natural disaster, or any forecasting problem models perform better with limited or noisy training data. Similarly we hope to give time series its ImageNet or Roberta moment
+
 - Develop few shot learning techniques for time series forecasting that can effectively train models to forecast on limited data.
 - Devise multi-modal learning techniques that can effectively incorporate geo-spatial data and other forms of meta-data with temporal data.
 - Crack open the "black-box" on deep models and provide new ways to explain and visualize deep models predictions.
