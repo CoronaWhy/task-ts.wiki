@@ -57,7 +57,7 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 
 
 ### Current Issues and Timeline
-For more details on our active projects and issues see our [GitHub board]() and view our latest meeting.
+For more details on our active projects and issues see our [GitHub board](https://github.com/CoronaWhy/task-ts/projects/1) and view our latest meeting.
 
 1. Analyze the effects of pre-training on COVID-19 forecasting performance. 
 2. Analyze the effects of Google mobility data on COVID-19 forecasting performance. 
