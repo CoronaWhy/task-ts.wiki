@@ -56,7 +56,7 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 5. Geo-spatial/temporal data lake of COVID-19, SARS, MERs, Ebola and other related datasets persisted to Dataverse.
 
 ### Current Issues and Timeline
-For more details on our active projects and issues see our [GitHub board]() and view our latest meeting.
+For more details on our active projects and issues see our [GitHub board]() and view our latest meeting. [Most Recent Meeting](https://drive.google.com/file/d/1EG41wZNSyZfZGjnIu5gYArfeuyw0spWE/view?usp=sharing)
 
 1. Analyze the effects of pre-training on COVID-19 forecasting performance. 
 2. Analyze the effects of Google mobility data on COVID-19 forecasting performance. 
