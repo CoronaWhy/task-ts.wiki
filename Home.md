@@ -29,7 +29,7 @@ Few deep learning research has studied few-shot learning for time series forecas
 - Crack open the "black-box" on deep models and provide new ways to explain and visualize deep models predictions.
 - Figure out innovative ways to integrate traditional statistical time series methods with latest in DL research from NLP and CV.
 
-(4) **ML Ops**
+(4) **MLOps**
 
 MLOps is a relatively new field that seeks to integrate techniques from software engineering and DevOps to make ML models function well in a production setting. As a new field we have the opportunity to help set standards and best practices with the way we develop our models and deploy them in a production environment.
 
