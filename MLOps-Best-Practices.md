@@ -7,7 +7,10 @@ In order for experiments to be reproducible three major things need to be met:
 1. Data Versioning 
 
    a. Store all data on a daily basis to GCS and Dataverse.
-   b.
+
+   b. Maintain historical versioned snapshots of data.
+   
+   c. Allow direct loading into flow from snapshot
 
 2. Experiment tracking 
 3. Code versioning 
