@@ -10,9 +10,10 @@ In order for experiments to be reproducible three major things need to be met:
 
    b. Maintain historical versioned snapshots of data.
    
-   c. Allow direct loading into flow from snapshot
+   c. Allow direct loading into flow from a historical snapshot.
 
 2. Experiment tracking 
+
 3. Code versioning 
 
 ** Extendibility Best Practices** 
