@@ -5,7 +5,9 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Population density 
 - [ ] Male to Female ration 
 - [ ] Core industries 
-- [ ] 
+- [ ] Transportation methods 
+- [ ] Average income
+- [ ] Racial makeup
 
 ## Generating an embedding
 
