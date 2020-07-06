@@ -20,4 +20,5 @@ One setup is to train a model on a dummy supervised task then use the resulting 
 
 ### Using raw features and fine-tuning 
 
+Another option is to simply create an embedder and train it with the rest of the model.
 ## Incorporating embedding
