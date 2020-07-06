@@ -47,9 +47,9 @@ MLOps is a relatively new field that seeks to integrate techniques from software
 
 1. Publications in top Machine Learning Conferences on novel time series forecasting models and few-shot times series learning methods
 
-2. Publications in top epidemiology journals on machine learning as methodological tool in studying COVID-19 and recommended interventions based on our model.
+2. Publications in top epidemiology journals on machine learning as a methodological tool in studying COVID-19 and recommended interventions based on our model.
 
-3. Daily dashboard of expected Coronavirus cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
+3. Daily dashboard of expected COVID-19 cases, deaths, hospitalizations in all U.S. and Western European Counties with contributing factors listed.
 
 4. Task agnostic open-source forecasting framework that can be leveraged to forecast time series problem. Along with pre-trained weights that can easily be loaded as a starting point for training models.
 
