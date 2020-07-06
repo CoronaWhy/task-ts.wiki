@@ -13,8 +13,10 @@ Different counties have different demographic distributions and geo-spatial prop
 
 ### Dummy supervised task 
 
+One setup is to train a model on a dummy supervised task then use the resulting intermediate representation. 
+
 ### Unsupervised approaches 
 
-### Using raw features 
+### Using raw features and fine-tuning 
 
 ## Incorporating embedding
