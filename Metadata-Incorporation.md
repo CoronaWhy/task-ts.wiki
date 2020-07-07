@@ -46,7 +46,7 @@ One setup is to train a model on a dummy supervised task then use the resulting 
 
 Auto-encoders are potentially very useful for forming a representation of high-dimensional data. Below is an example of an auto-encoder architecture we are currently testing. In this case the embedding 
 
-<img src="https://user-images.githubusercontent.com/3865062/86799664-32be6580-c040-11ea-852a-e9b7676e9635.png" alt="Basic auto encoder for meta-data" width=350px height=390px>
+<img src="https://raw.githubusercontent.com/CoronaWhy/task-ts/master/images/base_autoencoder.png" alt="Basic auto encoder for meta-data" width=350px height=390px>
 
 ### Using raw features and fine-tuning 
 
