@@ -8,7 +8,8 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Transportation methods 
 - [ ] Average income
 - [ ] Racial makeup
-- [ ] Building/Store spacing
+- [ ] Number of store/shops/bars
+- [ ] Road networks and city layout.
 
 ## Generating an embedding
 
