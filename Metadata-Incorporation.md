@@ -11,6 +11,12 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Number of store/shops/bars
 - [ ] Road networks and city layout.
 
+Relevant tickets 
+- [ ] [Collect demographic data](https://github.com/CoronaWhy/task-ts/issues/44)
+- [ ] [Add flow forecast module for meta-data embedders]()
+- [ ] [Add flow forecast parameter to specify meta-model fusion]()
+- [ ] [Run experiments with auto-encoder meta-data](https://github.com/CoronaWhy/task-ts/issues/66)
+
 ## Data-sources 
 
 Some of the data can be found on Kaggle datasets other data we will have to build scrapers to the official Census website. Secondly, its not clear yet where we can find data on other countries (i.e. Western Europe, Canada, etc). Acquiring geospatial data poses another issue. One idea is to use a high-resolution satellite image of the county and feed it into a CNN model where it would learn to extract good features.  
