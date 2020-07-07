@@ -22,7 +22,7 @@ Relevant tickets
 Some of the data can be found on Kaggle datasets other data we will have to build scrapers to the official Census website. Secondly, its not clear yet where we can find data on other countries (i.e. Western Europe, Canada, etc). Acquiring geospatial data poses another issue. One idea is to use a high-resolution satellite image of the county and feed it into a CNN model where it would learn to extract good features.  
 
 - [Population and demographic data](https://www.kaggle.com/ringhilterra17/enrichednytimescovid19?select=us_county_pop_and_shps.csv)
-- [Geospatial data]
+- [Geospatial data](https://developers.google.com/maps/documentation/staticmaps/)
 
 ## Generating an embedding
 
