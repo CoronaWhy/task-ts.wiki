@@ -17,9 +17,12 @@ Different counties have different demographic distributions and geo-spatial prop
 
 ### Dummy supervised task 
 
-One setup is to train a model on a dummy supervised task then use the resulting intermediate representation. With this method we could train a model to predict the total number of new cases thirty days after the first case. This could for instance give the model an effective representation of how meta attributes relate to the target county. There are many types of these "dummy" supervised tasks we could explore for instance also 
+One setup is to train a model on a dummy supervised task then use the resulting intermediate representation. With this method we could train a model to predict the total number of new cases thirty days after the first case. This could for instance give the model an effective representation of how meta attributes relate to the target county. There are many types of these "dummy" supervised tasks we could explore for instance also, however  
 
 ### Unsupervised approaches 
+
+** Autoencoders** 
+
 
 ### Using raw features and fine-tuning 
 
