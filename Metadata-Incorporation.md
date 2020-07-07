@@ -29,14 +29,17 @@ Some of the data can be found on Kaggle datasets other data we will have to buil
 | Method  | Pros  | Cons |
 |---|---|---|
 | Supervised learning task  |    <li> Learned representations likely have actual association with infection rates. </li>| <li> Usually task specific and probably won't generalize to other forecasting problems </li>  |
-| Raw model  |   |   |  |
+| Raw model  | <li> No need to train initially. </li>   |   |  |
 | Unsupervised methods  |   |   | 
 
 ### Dummy supervised task 
 
 One setup is to train a model on a dummy supervised task then use the resulting intermediate representation. With this method we could train a model to predict the total number of new cases thirty days after the first case. This could for instance give the model an effective representation of how meta attributes relate to the target county. There are many types of these "dummy" supervised tasks we could explore for instance also:
 
-- Predict 
+- Predicting average number of new cases per day (for first three months)
+- Predicting total cases after two months. 
+- Using some multitask combination of the above methods to form a better spread representation.
+
 
 
 
