@@ -1,6 +1,6 @@
 ## Problem
 
-Different counties have different demographic distributions and geo-spatial properties. Therefore spread of infection varies a lot based on the size of the county, population density, population age, industries, etc. Factors we want to consider 
+Different counties have different demographic distributions and geo-spatial properties. Therefore spread of infection varies a lot based on the size of the county, population density, population age, industries, etc. In order to effectively incorporate this into the model we need leverage the following factors:
 - [ ] Age (mean or median)
 - [ ] Population density 
 - [ ] Male to Female ratio 
@@ -10,6 +10,8 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Racial makeup
 - [ ] Number of store/shops/bars
 - [ ] Road networks and city layout.
+
+## Data-sources 
 
 ## Generating an embedding
 
