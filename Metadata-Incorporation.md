@@ -12,6 +12,7 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Road networks and city layout.
 
 ## Data-sources 
+TBD 
 
 ## Generating an embedding
 
@@ -22,7 +23,7 @@ One setup is to train a model on a dummy supervised task then use the resulting 
 ### Unsupervised approaches 
 
 ** Autoencoders** 
-
+Autoencoders are another 
 
 ### Using raw features and fine-tuning 
 
