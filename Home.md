@@ -34,7 +34,7 @@ Few deep learning research has studied few-shot learning for time series forecas
 MLOps is a relatively new field that seeks to integrate techniques from software engineering and DevOps to make ML models function well in a production setting. As a new field we have the opportunity to help set standards and best practices with the way we develop our models and deploy them in a production environment.
 
 - Showcase experiment tracking and extendibility best practices with configuration files.
-- Show template for proper unit tests and continuous deployment of packages and ML models to production.
+- Show a template for proper unit tests and continuous deployment of packages and ML models to production.
 - Demonstrate how versioned datasets enable completely reproducible results. 
 - Develop continuous retraining pipelines that automatically train and re-deploy top models as new data comes in.
 
@@ -64,5 +64,5 @@ For more details on our active projects and issues see our [GitHub board](https:
 4. Working to incorporate new data sources into our data lake.
 
 ### Accomplishments 
-- Published abstract at the ICML Global Health Workshop
+- Published abstract at the ICML Global Health Workshop.
 
