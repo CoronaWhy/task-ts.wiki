@@ -33,7 +33,7 @@ Some of the data can be found on Kaggle datasets other data we will have to buil
 |---|---|---|
 | Supervised learning task  |    <li> Learned representations likely have actual association with infection rates. </li> | <li> Most likely the model architecture will not generalize to other forecasting tasks. </li> |
 | Raw model  | <li> No need to pre-train model </li>  <li> Embeddings would directly relate to forecasting </li>   | <li>Might be hard for model to learn good county level features from general forecasts noise</li> |  |
-| Unsupervised methods  |   |   | 
+| Unsupervised methods  | <li>Generalizable to any task</li> <li> No labels or supervised task required </li>  | <li> Not COVID specific </li>    | 
 
 ### Dummy supervised task 
 
