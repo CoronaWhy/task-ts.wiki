@@ -11,11 +11,14 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Number of store/shops/bars
 - [ ] Road networks and city layout.
 
-Relevant tickets 
+### Relevant tickets 
 - [ ] [Collect demographic data](https://github.com/CoronaWhy/task-ts/issues/44)
 - [ ] [Add flow forecast module for meta-data embedders]()
 - [ ] [Add flow forecast parameter to specify meta-model fusion]()
 - [ ] [Run experiments with auto-encoder meta-data](https://github.com/CoronaWhy/task-ts/issues/66)
+
+### Relevant Meetings 
+[Discussion with Kriti and Isaac](https://drive.google.com/file/d/1GoR5e97BSLZc7PJI47tC3zhxZXZAmHKY/view?usp=sharing) 
 
 ## Data-sources 
 
