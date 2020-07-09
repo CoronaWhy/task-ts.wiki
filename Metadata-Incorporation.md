@@ -19,7 +19,7 @@ Different counties have different demographic distributions and geo-spatial prop
 
 ### Relevant Meetings 
 [Discussion with Kriti and Isaac](https://drive.google.com/file/d/1GoR5e97BSLZc7PJI47tC3zhxZXZAmHKY/view?usp=sharing) 
-
+[Discussion on general call]()
 ## Data-sources 
 
 Some of the data can be found on Kaggle datasets other data we will have to build scrapers to the official Census website. Secondly, its not clear yet where we can find data on other countries (i.e. Western Europe, Canada, etc). Acquiring geospatial data poses another issue. One idea is to use a high-resolution satellite image of the county and feed it into a CNN model where it would learn to extract good features.  
@@ -32,7 +32,7 @@ Some of the data can be found on Kaggle datasets other data we will have to buil
 | Method  | Pros  | Cons |
 |---|---|---|
 | Supervised learning task  |    <li> Learned representations likely have actual association with infection rates. </li> | <li> Most likely the model architecture will not generalize to other forecasting tasks. </li> |
-| Raw model  | <li> No need to pre-train model </li>  <li> Embeddings would directly relate to forecasting </li>   | <li>Might be hard for model to learn good county level features from general forecasts noise</li>  <li>Embeddings wouldn't work well on other tasks </li>  |  |
+| Raw model  | <li> No need to pre-train model </li>  <li> Embeddings would directly relate to forecasting </li>   | <li>Might be hard for model to learn good county level features from general forecasts noise</li> |  |
 | Unsupervised methods  |   |   | 
 
 ### Dummy supervised task 
