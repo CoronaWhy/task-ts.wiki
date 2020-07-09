@@ -29,7 +29,7 @@ Some of the data can be found on Kaggle datasets other data we will have to buil
 | Method  | Pros  | Cons |
 |---|---|---|
 | Supervised learning task  |    <li> Learned representations likely have actual association with infection rates. </li> | <li> Most likely the model architecture will not generalize to other forecasting tasks. </li> |
-| Raw model  |    |   |  |
+| Raw model  | <li> No need to pre-train model </li>  <li> Embeddings would directly relate to forecasting </li>   | <li></li>  <li></li>  |  |
 | Unsupervised methods  |   |   | 
 
 ### Dummy supervised task 
