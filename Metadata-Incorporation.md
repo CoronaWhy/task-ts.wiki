@@ -41,6 +41,7 @@ One setup is to train a model on a dummy supervised task then use the resulting 
 
 - Predicting average number of new cases per day (for first three months)
 - Predicting total cases after two months. 
+- Predicting total hospitalizations after 30 days.
 - Using some multitask combination of the above methods to form a better spread representation.
 
 
