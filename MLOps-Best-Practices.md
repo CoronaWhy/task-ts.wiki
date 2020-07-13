@@ -20,6 +20,8 @@ In order for experiments to be reproducible three major things need to be met:
    a. Store all experiment code to GitHub and tag each experiment with a commit hash.
 
    b. Store full notebooks to Github. 
+   
+   c. Store configuration files themselves.
 
 **Extendibility Best Practices** 
 
