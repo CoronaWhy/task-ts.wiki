@@ -14,7 +14,7 @@ In order for experiments to be reproducible three major things need to be met:
    c. Allow direct loading into flow from a historical snapshot.
 
 2. Experiment tracking 
-s
+scheme
 
 3. Code/Config versioning 
 
