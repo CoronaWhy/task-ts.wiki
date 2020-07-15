@@ -5,6 +5,6 @@ Possible relevant papers from ICML 2020. We may want to make contact with author
 
 ## Transfer Papers
 
-[ ]
+[LEEP: A New Measure to Evaluate Transferability of Learned Representations]
 
 ## Multi-modal papers
