@@ -1,5 +1,6 @@
 ## Summary Overview 
-There are several differ
+There are several different methods we can use for forecasting each with its own pros/cons. 
+
 ### New cases 
 | Method  | Pros   | Cons |
 |---|---|---|
