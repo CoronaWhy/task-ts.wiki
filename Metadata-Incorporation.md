@@ -61,6 +61,13 @@ Another option is to simply create an embedding model and train it with the rest
 
 ## Preliminary evaluation of embeddings
 
+### Cosine similarity 
+
+
 ## Incorporating embedding 
 
-Once we have the emebedding 
+Once we have the embedding we need to find an effective way to fuse it with the temporal data. 
+
+### Vanilla Concatenation 
+
+One simple method to adding the 
