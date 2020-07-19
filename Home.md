@@ -5,7 +5,7 @@ Task TS sits at the crossroads of a lot of interesting areas within epidemiology
 
 (1) **[Coronavirus and response](https://towardsdatascience.com/sweeping-towards-better-coronavirus-forecasting-cce3b5d9a6f9)** 
 
-Directly reducing the loss of life and economic impact of Coronavirus through effective forecasting and gauging policy interventions remains our primary objective.
+Directly reducing the loss of life and economic impact of Coronavirus through effective forecasting and gauging policy interventions remains our primary objective. Specifically:
 
 - Develop models that can effectively forecast new Coronavirus cases, deaths, and hospitalizations 14 days into the future. These can aid in public-policy decisions about when to lock-down or open up specific counties. They can also inform hospitals of when to stock up on PPE.
 - Use trained models to provide insights into virus transmission mechanics and utility of public policy interventions.
