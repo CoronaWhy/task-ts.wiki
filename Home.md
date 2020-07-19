@@ -64,5 +64,5 @@ For more details on our active projects and issues see our [GitHub board](https:
 4. Working to incorporate new data sources into our data lake.
 
 ### Accomplishments 
-- Published abstract at the ICML Global Health Workshop.
+- Published [abstract](https://www.linkedin.com/feed/update/urn%3Ali%3Aactivity%3A6679473829284216832?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base%3Bh3odEr3RTSagKiB%2BQh%2B1NA%3D%3D&licu=urn%3Ali%3Acontrol%3Ad_flagship3_profile_view_base-view_activity_details) and [poster](https://github.com/CoronaWhy/task-ts/files/4875047/poster_ts.1.pdf) at the ICML Global Health Workshop.
 
