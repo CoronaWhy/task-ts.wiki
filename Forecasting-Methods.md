@@ -24,6 +24,7 @@ Forecasting the number of hospitalization helps with planning hospital staffing 
 | Active ICU admission| <li> Still high granularity </li> <li> Works better on non-stationary data </li>  |   |   |   |
 
 
-### 
+### ICU Beds
+
 
 ### Analysis 
