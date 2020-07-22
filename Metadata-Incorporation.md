@@ -8,7 +8,7 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Transportation methods 
 - [ ] Average income
 - [ ] Racial makeup (specifically precent black, hispanic, non-white, etc)
-- [ ] Number of store/shops/bars
+- [ ] Number of store/shops/bars (bars very important)
 - [ ] Road networks and city layout.
 
 ### Relevant tickets 
@@ -81,5 +81,7 @@ Once we have the embedding we need to find an effective way to fuse it with the 
 ### Vanilla Concatenation 
 
 One simple method of adding the embedding to the model is vector concatenation. Here we would 
+
+###
 
 ### 
