@@ -63,7 +63,15 @@ Another option is to simply create an embedding model and train it with the rest
 
 ### Cosine similarity 
 
-One method of eval. Here we look at the most similar counties based on cosine values. The intuition is that the embeddings should show 
+One method of eval. Here we look at the most similar counties based on cosine values. The intuition is that the embeddings should show demographically close counties with high scores and distant counties with poor ones.
+
+### Clustering
+
+We can also cluster based on the embeddings. In theory similar counties should form distinct sub-clusters. 
+
+### Classification task
+
+We can also create a classification to classify the total number of cases and test on that.
 
 
 ## Incorporating embedding 
