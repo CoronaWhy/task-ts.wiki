@@ -8,7 +8,7 @@ Different counties have different demographic distributions and geo-spatial prop
 - [ ] Transportation methods 
 - [ ] Average income
 - [ ] Racial makeup (specifically precent black, hispanic, non-white, etc)
-- [ ] Number of store/shops/bars (bars very important)
+- [ ] Number of store/shops/bars (bars very important Fauci)
 - [ ] Road networks and city layout.
 
 ### Relevant tickets 
