@@ -63,6 +63,8 @@ Another option is to simply create an embedding model and train it with the rest
 
 ### Cosine similarity 
 
+One method of eval. Here we look at the most similar counties based on cosine values. The intuition is that the embeddings should show 
+
 
 ## Incorporating embedding 
 
@@ -70,4 +72,6 @@ Once we have the embedding we need to find an effective way to fuse it with the 
 
 ### Vanilla Concatenation 
 
-One simple method to adding the 
+One simple method of adding the embedding to the model is vector concatenation. Here we would 
+
+### 
