@@ -19,6 +19,7 @@ Different counties have different demographic distributions and geo-spatial prop
 
 ### Relevant Meetings 
 [Discussion with Kriti and Isaac](https://drive.google.com/file/d/1GoR5e97BSLZc7PJI47tC3zhxZXZAmHKY/view?usp=sharing) 
+
 [Discussion on general call]()
 ## Data-sources 
 
@@ -76,11 +77,11 @@ We can also create a classification to classify the total number of cases and te
 
 ## Incorporating embedding 
 
-Once we have the embedding we need to find an effective way to fuse it with the temporal data. 
+Once we have the embedding we need to find an effective way to fuse it with the temporal data. There are multiple ways to fuse representations.
 
 ### Vanilla Concatenation 
 
-One simple method of adding the embedding to the model is vector concatenation. Here we would 
+One simple method of adding the embedding to the model is vector concatenation. 
 
 ###
 
