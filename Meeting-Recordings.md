@@ -1,4 +1,5 @@
 Links to be posted here.
+** Update 7/23 We will no longer be posting meetings here. Instead we have created YouTube Playlist that you can reference**
 
 
 ### Kick-off video 
