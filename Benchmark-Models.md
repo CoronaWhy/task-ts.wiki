@@ -1,8 +1,8 @@
 # Models for Benchmarking
 
-A. The LEMMA Model
+## A. The LEMMA Model
 
-I. Model Description
+### I. Model Description
 
 LEMMA (Local Epidemic Modeling for Management & Action) “allows for a range of user-specified parameterizations (including on the model structure) and is fit using case series data of COVID-19 hospitalizations.”. The COVID-19 case series used are recoded for both confirmed cases and persons under investigation (PUI) and are as follows:
 •	Hospitalizations (including ICU)
@@ -12,7 +12,7 @@ LEMMA (Local Epidemic Modeling for Management & Action) “allows for a range of
 
 Thus, the model is fit using a total of 8 data series.
 
-II. Methodology
+### II. Methodology
 
 The LEMMA model is based on a SEIR (Susceptible, Exposed, Infectious, and Recovered) model that uses Hamiltonian MCMC for parameter estimation:
 “The Santa Cruz County (SCZ) COVID-19 model is a time-discrete, stochastic SEIR model that uses Bayesian statistical methods, such as Hamiltonian Markov Chain Monte Carlo (MCMC) simulations, to forecast the COVID-19 pandemic in Santa Cruz County, California” 
@@ -55,7 +55,7 @@ Other model parameters that require initialization using a single valued and not
 Apart from the model parameter initializations, the model requires the 8 aforementioned data series and a set of initializations for model 
 reproducibility and presentation. 
 
-III. Model Output
+### III. Model Output
 
 The model returns short and long term forecasts of the 0th to 100th percentiles (at a distance of 5 percentiles) for:
 
@@ -69,10 +69,10 @@ The model returns short and long term forecasts of the 0th to 100th percentiles 
 
 •	Retransmission rate
 
-IV. Benchmarking Against Transformer Model
+### IV. Benchmarking Against Transformer Model
 
-IV.I Comparison Methodology
+### IV.I Comparison Methodology
 
-IV.II Results
+### IV.II Results
 
 
